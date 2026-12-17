@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Open Problem 2.5 (op:oc-norm) in Ordered Banach Spaces",
+  "description": "From Jochen Glück, \"Increasing sequences in ordered Banach spaces – New theorems and open problems\", J. Math. Anal. Appl. 551(2) (2025), 129694 (arXiv:2409.19768, DOI: 10.1016/j.jmaa.2025.129694), Open Problem 2.5 (\\label{op:oc-norm}):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2409.19768",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
